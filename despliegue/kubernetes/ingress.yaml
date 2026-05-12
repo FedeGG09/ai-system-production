@@ -1,0 +1,17 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: ai-system-ingress
+  namespace: ai-system
+spec:
+  rules:
+    - host: ai-system.local
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: ai-system-service
+                port:
+                  number: 80

@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+python-dotenv
+pydantic
+pytest
+langchain
+langgraph
+langsmith
+openai
+chromadb
+sentence-transformers
+langchain-community
+langchain-openai
+arize-phoenix

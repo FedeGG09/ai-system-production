@@ -1,0 +1,20 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: ai-system
+  namespace: ai-system
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: ai-system
+  template:
+    metadata:
+      labels:
+        app: ai-system
+    spec:
+      containers:
+        - name: api
+          image: ai-system:latest
+          ports:
+            - containerPort: 8000

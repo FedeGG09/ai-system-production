@@ -1,0 +1,5 @@
+LangChain permite orquestar aplicaciones con LLMs.
+LangGraph sirve para flujos cíclicos y agentes con estado.
+MCP estandariza herramientas externas.
+LangSmith y Phoenix ayudan con observabilidad.
+RAG mejora las respuestas recuperando contexto relevante.
